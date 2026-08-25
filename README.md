@@ -2,7 +2,7 @@
 
 A single-page web tool that decodes the 9-byte GNSS telemetry packet sent by the AetherSpace REXUS Free Falling Unit (FFU) and plots the resulting fix on a map.
 
-**Live site: <https://woutlyen.github.io/AETHER_FFU_Locator_Website/>**
+**Live site: <https://aetherspacebe.github.io/REXUS_FFU_LOCATOR_WEBSITE/>**
 
 Paste or type the nine hex bytes received from the downlink, hit decode, and the tool shows latitude, longitude and altitude, and flies the map to the FFU's position — useful for recovery in the field at Esrange.
 
